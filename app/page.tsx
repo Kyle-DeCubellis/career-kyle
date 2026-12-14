@@ -24,7 +24,7 @@ export default function Home() {
               kyleopsdev@gmail.com
             </a>
             <a
-              href="https://linkedin.com/in/kdecubellis"
+              href="https://linkedin.com/in/kyledecubellis"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-pill"
@@ -121,12 +121,12 @@ export default function Home() {
               kyleopsdev@gmail.com
             </a>
             <a
-              href="https://linkedin.com/in/kdecubellis"
+              href="https://linkedin.com/in/kyledecubellis"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm font-medium link-accent"
             >
-              linkedin.com/in/kdecubellis
+              linkedin.com/in/kyledecubellis
             </a>
           </div>
         </section>
