@@ -20,8 +20,8 @@ export default function Home() {
             AI.
           </p>
           <div className="flex flex-wrap gap-4">
-            <a href="mailto:kyledecubellis@gmail.com" className="btn-pill">
-              kyledecubellis@gmail.com
+            <a href="mailto:kyleopsdev@gmail.com" className="btn-pill">
+              kyleopsdev@gmail.com
             </a>
             <a
               href="https://linkedin.com/in/kdecubellis"
@@ -117,8 +117,8 @@ export default function Home() {
             Open to conversations about product strategy, hardware, and AI.
           </p>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
-            <a href="mailto:kyledecubellis@gmail.com" className="text-sm font-medium link-accent">
-              kyledecubellis@gmail.com
+            <a href="mailto:kyleopsdev@gmail.com" className="text-sm font-medium link-accent">
+              kyleopsdev@gmail.com
             </a>
             <a
               href="https://linkedin.com/in/kdecubellis"
