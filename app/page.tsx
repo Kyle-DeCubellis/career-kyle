@@ -9,6 +9,7 @@ const SPECS = [
   { label: "Revenue of the product line", value: "$1B+", source: "Bose" },
   { label: "Customers reached", value: "1M+", source: "Hatch" },
   { label: "Products in the lineup", value: "30+", source: "Raycon" },
+  { label: "Patents granted", value: "10", source: "4 utility, 6 design" },
   { label: "Kickstarter result", value: "7x goal", source: "Raycon" },
   { label: "Manual ops work cut with AI", value: "87%", source: "Raycon product ops" },
 ];
@@ -18,7 +19,7 @@ const ROLES = [
     years: "2021 - now",
     company: "Raycon Global",
     role: "VP of Product Strategy & Operations",
-    body: "I built the product team from scratch and own the P&L for 30+ products: earbuds, headphones, open-ear and bone conduction. We design here and manufacture with partners in China. One launch raised 7x its Kickstarter goal.",
+    body: "I built the product team from scratch and own the P&L for 30+ products: earbuds, headphones, open-ear and bone conduction. We design here and manufacture with partners in China. One launch raised 7x its Kickstarter goal, and I hold 6 design patents for Raycon products.",
     tags: ["P&L", "Team building", "Manufacturing", "AI tools"],
   },
   {
@@ -32,7 +33,7 @@ const ROLES = [
     years: "2012 - 2020",
     company: "Bose Corporation",
     role: "Senior Project Engineer",
-    body: "Eight years as an engineer taking earphones from early concept to mass production. 5M+ units shipped on a product line worth over $1B. My name is on patents for noise cancelling, in-ear sensors and cord hardware.",
+    body: "Eight years as an engineer taking earphones from early concept to mass production. 5M+ units shipped on a product line worth over $1B. I hold 4 utility patents from that work, covering noise cancelling, in-ear sensors, cord hardware and modular audio.",
     tags: ["Acoustics", "Manufacturing", "Patents"],
   },
 ];
@@ -78,30 +79,35 @@ const PATENTS = [
     fig: "FIG. 2",
     number: "US10820088B2",
     title: "Active noise reduction earphone",
-    status: "Granted patent",
     Figure: FigAnr,
   },
   {
     fig: "FIG. 3",
-    number: "US9635448B2",
-    title: "T-shaped joint in a headphone cord",
-    status: "Granted patent",
-    Figure: FigJoint,
-  },
-  {
-    fig: "FIG. 4",
-    number: "US20170034615A1",
+    number: "US10057675B2",
     title: "Integration of sensors into earphones",
-    status: "Published application",
     Figure: FigSensor,
   },
   {
+    fig: "FIG. 4",
+    number: "US9635448B2",
+    title: "T-shaped joint in a headphone cord",
+    Figure: FigJoint,
+  },
+  {
     fig: "FIG. 5",
-    number: "US20210341762A1",
-    title: "Modular acoustic systems",
-    status: "Published application",
+    number: "EP4144099B1",
+    title: "Acoustic module for head-worn device",
     Figure: FigModular,
   },
+];
+
+const DESIGN_PATENTS = [
+  { number: "USD1021870S1", title: "Wireless earbud", year: "2024" },
+  { number: "USD1037218S1", title: "Wireless earbud", year: "2024" },
+  { number: "USD1024935S1", title: "Charging case", year: "2024" },
+  { number: "USD1024936S1", title: "Charging case", year: "2024" },
+  { number: "USD1024937S1", title: "Charging case", year: "2024" },
+  { number: "USD1038086S1", title: "Wireless speaker", year: "2024" },
 ];
 
 export default function Home() {
@@ -235,11 +241,11 @@ export default function Home() {
           id="patents"
           n="04"
           label="Patents"
-          title="Patents from my time at Bose."
-          intro="Each one links to Google Patents."
+          title="10 granted patents."
+          intro="4 utility patents from Bose and 6 design patents from Raycon. Each one links to Google Patents."
         >
           <ul className="grid gap-px border border-rule bg-rule sm:grid-cols-2">
-            {PATENTS.map(({ fig, number, title, status, Figure }) => (
+            {PATENTS.map(({ fig, number, title, Figure }) => (
               <li key={number} className="bg-paper">
                 <a
                   href={`https://patents.google.com/patent/${number}`}
@@ -252,13 +258,33 @@ export default function Home() {
                   </div>
                   <div className="mt-6 flex items-baseline justify-between gap-4">
                     <span className="t-label text-muted">{fig}</span>
-                    <span className="t-label text-muted">{status}</span>
+                    <span className="t-label text-muted">Utility / Bose</span>
                   </div>
                   <p className="t-h3 mt-2 !text-[1.125rem]">{title}</p>
                   <p className="mt-1 font-mono text-[0.875rem] text-muted group-hover:text-signal">
                     {number} <span aria-hidden="true">↗</span>
                     <span className="sr-only">(opens Google Patents)</span>
                   </p>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <h3 className="t-label mt-10 text-muted">Design patents / Raycon</h3>
+          <ul className="mt-3 border-t border-ink">
+            {DESIGN_PATENTS.map((d) => (
+              <li key={d.number} className="border-b border-rule">
+                <a
+                  href={`https://patents.google.com/patent/${d.number}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group grid grid-cols-[1fr_auto] items-baseline gap-4 py-3 transition-colors hover:bg-paper-2 sm:grid-cols-[1fr_10rem_4rem]"
+                >
+                  <span>{d.title}</span>
+                  <span className="font-mono text-[0.875rem] text-muted group-hover:text-signal">
+                    {d.number} <span aria-hidden="true">↗</span>
+                    <span className="sr-only">(opens Google Patents)</span>
+                  </span>
+                  <span className="hidden text-right font-mono text-[0.875rem] text-muted sm:block">{d.year}</span>
                 </a>
               </li>
             ))}
