@@ -54,6 +54,7 @@ export const viewport: Viewport = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": `${SITE_URL}/#person`,
   name: "Kyle DeCubellis",
   url: SITE_URL,
   email: "mailto:kyleopsdev@gmail.com",
