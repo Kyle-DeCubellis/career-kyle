@@ -32,7 +32,7 @@ const ROLES = [
   {
     years: "2012 - 2020",
     company: "Bose Corporation",
-    role: "Senior Project Engineer",
+    role: "Product Engineer",
     body: "Eight years as an engineer taking earphones from early concept to mass production. 5M+ units shipped on a product line worth over $1B. I hold 4 utility patents from that work, covering noise cancelling, in-ear sensors, cord hardware and modular audio.",
     tags: ["Acoustics", "Manufacturing", "Patents"],
   },
