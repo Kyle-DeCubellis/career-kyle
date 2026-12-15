@@ -1,0 +1,21 @@
+# Kyle DeCubellis
+
+> Kyle DeCubellis is VP of Product, AI at Raycon Global, based in Massachusetts. He has spent 15+ years building consumer electronics: product engineer at Bose (2012-2020), Principal Product Manager at Hatch (2020-2021), and Raycon (2021-present). He holds 10 granted patents (4 utility, 6 design).
+
+## Experience
+
+- Raycon Global (2021-present), VP of Product, AI: built the product team, owns the P&L for 30+ products across earbuds, headphones, open-ear and bone conduction; one launch raised 7x its Kickstarter goal; AI tooling cut manual product-ops work by 87%.
+- Hatch (2020-2021), Principal Product Manager: WiFi and Bluetooth connected devices, 1M+ customers.
+- Bose (2012-2020), Product Engineer: earphones from concept to mass production, 5M+ units shipped on a $1B+ product line.
+
+## Patents
+
+- Utility (Bose): US10820088B2 active noise reduction earphone; US10057675B2 integration of sensors into earphones; US9635448B2 T-shaped joint in a headphone cord; EP4144099B1 acoustic module for head-worn device.
+- Design (Raycon, 2024): USD1021870S1 and USD1037218S1 wireless earbud; USD1024935S1, USD1024936S1 and USD1024937S1 charging case; USD1038086S1 wireless speaker.
+
+## Links
+
+- [Full profile](https://kyledecubellis.com/)
+- [LinkedIn](https://www.linkedin.com/in/kyledecubellis)
+- [kyledec.com](https://kyledec.com/): Kyle's studio building websites, local SEO and AI tools for small businesses
+- Email: kyleopsdev@gmail.com
