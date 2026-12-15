@@ -1,16 +1,78 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
 import "./globals.css";
 
+const plexSans = localFont({
+  src: "./fonts/plex-sans.woff2",
+  weight: "100 700",
+  variable: "--font-plex-sans",
+  display: "swap",
+});
+
+const plexMono = localFont({
+  src: [
+    { path: "./fonts/plex-mono-400.woff2", weight: "400" },
+    { path: "./fonts/plex-mono-500.woff2", weight: "500" },
+  ],
+  variable: "--font-plex-mono",
+  display: "swap",
+});
+
+const SITE_URL = "https://kyledecubellis.com";
+const TITLE = "Kyle DeCubellis - Product and Hardware";
+const DESCRIPTION =
+  "I've spent 15 years building consumer products: engineer at Bose, product manager at Hatch, now VP of Product, AI at Raycon.";
+
 export const metadata: Metadata = {
-  title: "Kyle DeCubellis — VP of Product | Hardware Leader | Builder",
-  description:
-    "15+ years building consumer electronics products from concept to mass production. 5 patents. Currently building iOS/Android apps with AI.",
+  metadataBase: new URL(SITE_URL),
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: "/" },
+  authors: [{ name: "Kyle DeCubellis", url: SITE_URL }],
   openGraph: {
-    title: "Kyle DeCubellis — VP of Product | Hardware Leader | Builder",
-    description:
-      "15+ years building consumer electronics products from concept to mass production. 5 patents. Currently building iOS/Android apps with AI.",
-    type: "website",
+    title: TITLE,
+    description: DESCRIPTION,
+    url: SITE_URL,
+    siteName: "Kyle DeCubellis",
+    type: "profile",
+    locale: "en_US",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f3efe6" },
+    { media: "(prefers-color-scheme: dark)", color: "#12110e" },
+  ],
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Kyle DeCubellis",
+  url: SITE_URL,
+  email: "mailto:kyleopsdev@gmail.com",
+  jobTitle: "VP of Product, AI",
+  worksFor: { "@type": "Organization", name: "Raycon Global" },
+  alumniOf: [
+    { "@type": "Organization", name: "Bose Corporation" },
+    { "@type": "Organization", name: "Hatch" },
+  ],
+  address: { "@type": "PostalAddress", addressRegion: "MA", addressCountry: "US" },
+  knowsAbout: [
+    "Consumer electronics",
+    "Product management",
+    "Acoustic engineering",
+    "Bluetooth Low Energy",
+    "Contract manufacturing",
+    "AI automation",
+  ],
+  sameAs: ["https://www.linkedin.com/in/kyledecubellis", "https://kyledec.com"],
 };
 
 export default function RootLayout({
@@ -19,8 +81,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className="antialiased">{children}</body>
+    <html lang="en" className={`${plexSans.variable} ${plexMono.variable}`}>
+      <body>
+        {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
+      </body>
     </html>
   );
 }
