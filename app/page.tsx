@@ -4,13 +4,13 @@ const EMAIL = "kyleopsdev@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/kyledecubellis";
 
 const SPECS = [
-  { label: "Years building product", value: "15+", source: "Bose, Hatch, Raycon" },
+  { label: "Years in consumer electronics", value: "15+", source: "Bose, Hatch, Raycon" },
   { label: "Units shipped", value: "5M+", source: "Bose earphone programs" },
-  { label: "Revenue line supported", value: "$1B+", source: "Bose" },
+  { label: "Revenue of the product line", value: "$1B+", source: "Bose" },
   { label: "Customers reached", value: "1M+", source: "Hatch" },
-  { label: "SKUs in active line", value: "30+", source: "Raycon" },
+  { label: "Products in the lineup", value: "30+", source: "Raycon" },
   { label: "Kickstarter result", value: "7x goal", source: "Raycon" },
-  { label: "Ops workload removed with AI", value: "87%", source: "Raycon product ops" },
+  { label: "Manual ops work cut with AI", value: "87%", source: "Raycon product ops" },
 ];
 
 const ROLES = [
@@ -18,56 +18,56 @@ const ROLES = [
     years: "2021 - now",
     company: "Raycon Global",
     role: "VP of Product Strategy & Operations",
-    body: "Built the product org from zero. Own the P&L and a 30+ SKU line across earbuds, headphones, open-ear and bone conduction audio, designed in the US and built with manufacturing partners in China. Took a launch to 7x its Kickstarter goal.",
-    tags: ["P&L ownership", "Org from zero", "China manufacturing", "AI operations"],
+    body: "I built the product team from scratch and own the P&L for 30+ products: earbuds, headphones, open-ear and bone conduction. We design here and manufacture with partners in China. One launch raised 7x its Kickstarter goal.",
+    tags: ["P&L", "Team building", "Manufacturing", "AI tools"],
   },
   {
     years: "2020 - 2021",
     company: "Hatch",
     role: "Principal Product Manager",
-    body: "Led connected-device product work on WiFi and BLE hardware for a brand with 1M+ customers and the #1 registered baby device in the US.",
-    tags: ["IoT", "WiFi + BLE", "Connected hardware"],
+    body: "Product manager for WiFi and Bluetooth devices at a company with over a million customers and the most-registered baby device in the US.",
+    tags: ["WiFi", "Bluetooth", "Connected devices"],
   },
   {
     years: "2012 - 2020",
     company: "Bose Corporation",
     role: "Senior Project Engineer",
-    body: "Eight years engineering earphones from concept through mass production on a $1B+ revenue line, with 5M+ units shipped. Named inventor on patents covering active noise reduction, in-ear sensors and cord hardware.",
-    tags: ["Acoustics", "Mass production", "Patents"],
+    body: "Eight years as an engineer taking earphones from early concept to mass production. 5M+ units shipped on a product line worth over $1B. My name is on patents for noise cancelling, in-ear sensors and cord hardware.",
+    tags: ["Acoustics", "Manufacturing", "Patents"],
   },
 ];
 
 const NOTES = [
   {
-    title: "Write the spec before the slide.",
-    body: "Ambiguity is the most expensive part in any BOM. Every program starts with a spec a factory can quote against and a test plan that can fail it.",
+    title: "Get the spec right early.",
+    body: "Vague specs cause most of the problems later on, so I put the time in up front and write things down.",
   },
   {
-    title: "Run the factory loop directly.",
-    body: "Designing in the US and building overseas works when specs are tight, dates are real and every action item has a named owner on both sides.",
+    title: "Stay close to the factory.",
+    body: "Working with overseas manufacturers goes best with clear deadlines and one owner for every task.",
   },
   {
-    title: "Ship the system, not the shell.",
-    body: "Enclosure, acoustics, firmware, BLE stack and app reach the customer as one product, so they get planned and tested as one.",
+    title: "Treat it as one product.",
+    body: "The hardware, firmware and app reach the customer together, so I plan and test them together.",
   },
   {
-    title: "Automate the work, keep the judgment.",
-    body: "AI agents handle voice-of-customer analysis, competitive tracking and content pipelines. People keep the calls that need taste.",
+    title: "Use AI for the busywork.",
+    body: "AI sorts customer feedback, tracks competitors and drafts content. People still make the decisions.",
   },
 ];
 
 const NOW = [
   {
-    title: "AI-native product operations",
-    body: "Automated VOC analysis, competitive intelligence agents and generative content pipelines that removed 87% of the manual workload.",
+    title: "AI tools for product ops",
+    body: "Tools that sort customer feedback, track competitors and produce content. They cut 87% of the manual work.",
   },
   {
-    title: "Mobile apps for BLE devices",
-    body: "Building native iOS and Android companion apps with AI development tools, focused on Bluetooth device integration.",
+    title: "Apps for Bluetooth devices",
+    body: "iOS and Android companion apps, built with AI coding tools.",
   },
   {
     title: "Websites for local businesses",
-    body: "A small studio designing and shipping fast, well-built sites on Next.js and Vercel.",
+    body: "I build sites for small businesses on the side.",
     href: "https://kyledec.com",
     linkLabel: "kyledec.com",
   },
@@ -123,7 +123,7 @@ export default function Home() {
           <nav aria-label="Primary" className="flex items-center gap-6 text-[0.9375rem]">
             <a href="#build-log" className="link hidden md:inline">Experience</a>
             <a href="#patents" className="link hidden md:inline">Patents</a>
-            <a href="#now" className="link hidden md:inline">Now</a>
+            <a href="#now" className="link hidden md:inline">Side projects</a>
             <a href={`mailto:${EMAIL}`} className="btn btn-primary !min-h-0 !py-2">
               Contact
             </a>
@@ -137,16 +137,15 @@ export default function Home() {
           <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-7">
               <p className="t-label text-muted">
-                VP of Product <span aria-hidden="true">/</span> Consumer hardware{" "}
-                <span aria-hidden="true">/</span> Massachusetts
+                VP of Product at Raycon <span aria-hidden="true">/</span> Massachusetts
               </p>
               <h1 className="t-display mt-6">
-                I turn prototypes into products that ship by the million.
+                I&apos;ve spent 15 years building consumer electronics.
               </h1>
               <p className="t-lead mt-8 max-w-[38rem] text-muted">
-                15+ years taking consumer electronics from the engineering bench to the factory
-                floor to the customer, at Bose, Hatch and Raycon. Today I run product with AI
-                doing the work of a much larger team.
+                First as an engineer at Bose, then as a product manager at Hatch, and now running
+                product at Raycon. Earbuds, headphones, connected devices, and the apps that go
+                with them.
               </p>
               <div className="mt-10 flex flex-wrap gap-3">
                 <a href={`mailto:${EMAIL}`} className="btn btn-primary">
@@ -171,7 +170,7 @@ export default function Home() {
         </section>
 
         {/* ── 01 Spec sheet ────────────────────────────── */}
-        <Section id="spec" n="01" label="Spec sheet" title="The short version, in numbers.">
+        <Section id="spec" n="01" label="By the numbers" title="The highlights.">
           <dl className="border-t border-ink">
             {SPECS.map((s) => (
               <div
@@ -194,7 +193,7 @@ export default function Home() {
         </Section>
 
         {/* ── 02 Build log ─────────────────────────────── */}
-        <Section id="build-log" n="02" label="Build log" title="Engineer first, then product, then the whole org.">
+        <Section id="build-log" n="02" label="Experience" title="Where I&apos;ve worked.">
           <ol className="border-t border-ink">
             {ROLES.map((r) => (
               <li key={r.company} className="grid gap-4 border-b border-rule py-8 md:grid-cols-[9rem_1fr] md:gap-8 md:py-10">
@@ -217,7 +216,7 @@ export default function Home() {
         </Section>
 
         {/* ── 03 Operating notes ───────────────────────── */}
-        <Section id="notes" n="03" label="Operating notes" title="How I run a hardware program.">
+        <Section id="notes" n="03" label="How I work" title="A few habits.">
           <ol className="grid gap-x-10 border-t border-ink sm:grid-cols-2">
             {NOTES.map((note, i) => (
               <li key={note.title} className="border-b border-rule py-7">
@@ -236,8 +235,8 @@ export default function Home() {
           id="patents"
           n="04"
           label="Patents"
-          title="Named inventor on audio hardware patents."
-          intro="Selected filings from my engineering years at Bose. Each links to the full record on Google Patents."
+          title="Patents from my time at Bose."
+          intro="Each one links to Google Patents."
         >
           <ul className="grid gap-px border border-rule bg-rule sm:grid-cols-2">
             {PATENTS.map(({ fig, number, title, status, Figure }) => (
@@ -267,7 +266,7 @@ export default function Home() {
         </Section>
 
         {/* ── 05 Now ───────────────────────────────────── */}
-        <Section id="now" n="05" label="Now" title="What I'm building outside the day job.">
+        <Section id="now" n="05" label="Side projects" title="What I do on the side.">
           <ul className="border-t border-ink">
             {NOW.map((item) => (
               <li key={item.title} className="grid gap-2 border-b border-rule py-6 md:grid-cols-[18rem_1fr] md:gap-8">
@@ -294,11 +293,11 @@ export default function Home() {
           <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
             <p className="t-label opacity-70">06 / Contact</p>
             <h2 className="t-display mt-6 max-w-[16ch] !text-[clamp(2.25rem,5vw,4rem)]">
-              Building something people hold, wear or hear?
+              Get in touch.
             </h2>
             <p className="t-lead mt-6 max-w-[40rem] opacity-80">
-              I&apos;m always up for a conversation about product leadership, hardware programs, and
-              putting AI to work inside product operations.
+              Happy to talk about product, hardware, or using AI at work. Email is the best way
+              to reach me.
             </p>
             <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
               <a
@@ -323,7 +322,7 @@ export default function Home() {
       <footer className="border-t border-rule">
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 px-5 py-6 font-mono text-[0.75rem] text-muted md:px-8">
           <span>&copy; {new Date().getFullYear()} Kyle DeCubellis</span>
-          <span>Sheet 1 of 1</span>
+          <span>Massachusetts</span>
         </div>
       </footer>
     </>

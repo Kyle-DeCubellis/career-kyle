@@ -19,9 +19,9 @@ const plexMono = localFont({
 });
 
 const SITE_URL = "https://kyledecubellis.com";
-const TITLE = "Kyle DeCubellis - VP of Product, Consumer Hardware";
+const TITLE = "Kyle DeCubellis - Product and Hardware";
 const DESCRIPTION =
-  "15+ years taking consumer electronics from prototype to mass production at Bose, Hatch and Raycon. Product org builder, patented audio engineer, and an AI-first operator.";
+  "I've spent 15 years building consumer electronics: engineer at Bose, product manager at Hatch, now VP of Product at Raycon.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
