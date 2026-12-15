@@ -28,13 +28,13 @@ export default function OpengraphImage() {
         }}
       >
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 22, color: MUTED, letterSpacing: 2 }}>
-          <span>VP OF PRODUCT AT RAYCON</span>
+          <span>VP OF PRODUCT, AI / RAYCON</span>
           <span style={{ color: SIGNAL }}>FIG. 1</span>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 84, fontWeight: 700, letterSpacing: -3, lineHeight: 1 }}>Kyle DeCubellis</div>
           <div style={{ fontSize: 40, marginTop: 24, color: MUTED, lineHeight: 1.2, maxWidth: 900 }}>
-            15 years building consumer electronics.
+            15 years building consumer products.
           </div>
         </div>
         <div style={{ display: "flex", gap: 48, fontSize: 26, borderTop: `2px solid ${INK}`, paddingTop: 24 }}>

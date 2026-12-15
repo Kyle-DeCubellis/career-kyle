@@ -21,7 +21,7 @@ const plexMono = localFont({
 const SITE_URL = "https://kyledecubellis.com";
 const TITLE = "Kyle DeCubellis - Product and Hardware";
 const DESCRIPTION =
-  "I've spent 15 years building consumer electronics: engineer at Bose, product manager at Hatch, now VP of Product at Raycon.";
+  "I've spent 15 years building consumer products: engineer at Bose, product manager at Hatch, now VP of Product, AI at Raycon.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -57,7 +57,7 @@ const jsonLd = {
   name: "Kyle DeCubellis",
   url: SITE_URL,
   email: "mailto:kyleopsdev@gmail.com",
-  jobTitle: "VP of Product Strategy & Operations",
+  jobTitle: "VP of Product, AI",
   worksFor: { "@type": "Organization", name: "Raycon Global" },
   alumniOf: [
     { "@type": "Organization", name: "Bose Corporation" },

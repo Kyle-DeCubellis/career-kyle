@@ -18,7 +18,7 @@ const ROLES = [
   {
     years: "2021 - now",
     company: "Raycon Global",
-    role: "VP of Product Strategy & Operations",
+    role: "VP of Product, AI",
     body: "I built the product team from scratch and own the P&L for 30+ products: earbuds, headphones, open-ear and bone conduction. We design here and manufacture with partners in China. One launch raised 7x its Kickstarter goal, and I hold 6 design patents for Raycon products.",
     tags: ["P&L", "Team building", "Manufacturing", "AI tools"],
   },
@@ -143,10 +143,10 @@ export default function Home() {
           <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-7">
               <p className="t-label text-muted">
-                VP of Product at Raycon <span aria-hidden="true">/</span> Massachusetts
+                VP of Product, AI <span aria-hidden="true">/</span> Raycon <span aria-hidden="true">/</span> Massachusetts
               </p>
               <h1 className="t-display mt-6">
-                I&apos;ve spent 15 years building consumer electronics.
+                I&apos;ve spent 15 years building consumer products.
               </h1>
               <p className="t-lead mt-8 max-w-[38rem] text-muted">
                 First as an engineer at Bose, then as a product manager at Hatch, and now running
